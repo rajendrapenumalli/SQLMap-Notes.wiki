@@ -12,7 +12,7 @@
 * Http Request+ Cookie+ For Known DB Type   sqlmap -u <url> --cookie='<cookie>'  --dbms=oracle  -v 3
 * http req+Cookie+Known DB +Just REST Request traffic 	sqlmap -u <url> --cookie='<cookie>'  --dbms=oracle  -v 
 
-rajendra@lv-ind-lpt-215l:~$ sqlmap -hh
+rajendra@laptop:~$ sqlmap -hh
         ___
        __H__
  ___ ___[)]_____ ___ ___  {1.2.4#stable}
