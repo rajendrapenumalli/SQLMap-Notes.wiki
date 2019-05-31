@@ -1,16 +1,18 @@
 ### SQL Injection:
 
 ### Installing SQL-map on ubuntu:
+Step-1: Update the package index:  _**sudo apt-get update**_
+Step-2: Install sqlmap deb package: _**sudo apt-get install sqlmap**_
+
+
 
 ### SQL Injection with:	
-
 ```
-
 * Enumerating databases:                    sqlmap -u <url> --dbs
-* HTTP request:			            sqlmap -u <url>
-* HTTP Request +Cookie+For all DB's         sqlmap -u <url> --cookie='<cookie>'  -v 5	
-* Http Request+ Cookie+ For Known DB Type   sqlmap -u <url> --cookie='<cookie>'  --dbms=oracle  -v 3
-* http req+Cookie+Known DB +Just REST Request traffic 	sqlmap -u <url> --cookie='<cookie>'  --dbms=oracle  -v 
+* HTTP request:			            sqlmap -u <url/http request>
+* HTTP Request +Cookie+For all DB's         sqlmap -u <url/http request> --cookie='<cookie>'  -v 5	
+* Http Request+ Cookie+ For Known DB Type   sqlmap -u <url/http request> --cookie='<cookie>'  --dbms=oracle  -v 3
+* http req+Cookie+Known DB +Just REST Request traffic 	sqlmap -u <url/http request> --cookie='<cookie>'  --dbms=oracle  -v 
 
 rajendra@laptop:~$ sqlmap -hh
         ___
