@@ -1,8 +1,8 @@
 ### SQL Injection:
 
 ### Installing SQL-map on ubuntu:
-Step-1: Update the package index:  _**sudo apt-get update**_
-Step-2: Install sqlmap deb package: _**sudo apt-get install sqlmap**_
+* Step-1: Update the package index:  _**sudo apt-get update**_
+* Step-2: Install sqlmap deb package: _**sudo apt-get install sqlmap**_
 
 
 
